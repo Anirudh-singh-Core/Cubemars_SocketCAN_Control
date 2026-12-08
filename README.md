@@ -29,6 +29,12 @@ flowchart TD
   style CORE fill:#fff3b0,stroke:#b8860b
 ```
 
+## Demo video
+
+[Watch the HandyFlie demo](https://github.com/Anirudh-singh-Core/Cubemars_SocketCAN_Control/blob/main/docs/media/handyflie-demo.mp4)
+
+Recorded on 8 December 2026. Open the video link to view or download the MP4.
+
 ## Start here
 
 - [Jetson Orin Nano setup and recovery](docs/jetson.md), including `./Recover_can`.
